@@ -111,15 +111,12 @@ Expandable dataset summary
 
 Clean and modern interface
 
-📎 GitHub Repository
-
-🔗 VOIS_AICTE_Oct2025_AnushkaShree
 
 🧾 Certificates
 
-Getting Started with Python - AICTE
+Getting Started with Python 
 
-Data Visualization - AICTE
+Data Visualization 
 
 🙌 Acknowledgment
 
